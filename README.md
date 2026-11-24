@@ -1,4 +1,4 @@
-# NeetCode Solutions — @GuyKawaii
+# NeetCode Solutions — @007cubed
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
